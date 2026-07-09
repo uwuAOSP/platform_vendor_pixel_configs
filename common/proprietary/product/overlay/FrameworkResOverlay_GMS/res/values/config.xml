@@ -4,13 +4,13 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <string-array name="config_locationExtraPackageNames">
+    <string-array name="config_locationExtraPackageNames" translatable="false">
         <item>com.google.android.gms.location.history</item>
     </string-array>
 
     <!-- Package name(s) containing location provider support. These packages will be auto-granted
          several permissions by the system, and should be system packages. -->
-    <string-array name="config_locationProviderPackageNames">
+    <string-array name="config_locationProviderPackageNames" translatable="false">
         <item>com.google.android.gms</item>
         <item>com.android.location.fused</item>
     </string-array>
