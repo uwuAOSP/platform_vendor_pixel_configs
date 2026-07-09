@@ -11,6 +11,7 @@ bool:config_honor_data_retry_timer_for_emergency_network
 bool:config_hspa_data_distinguishable
 bool:config_keyboardVibrationSettingsSupported
 bool:config_LTE_eri_for_network_name
+bool:config_minmode_enabled
 bool:config_nfc_conflict_with_usb_audio
 bool:config_nfc_conflict_with_wlc
 bool:config_pauseWallpaperRenderWhenStateChangeEnabled
@@ -21,6 +22,7 @@ bool:config_repairModeSupported
 bool:config_ringtoneVibrationSettingsSupported
 bool:config_screen_protector_notification_enabled
 bool:config_screen_protector_notification_v2
+bool:config_screen_protector_notification_v2_1
 bool:config_sendPackageName
 bool:config_show_cdma
 bool:config_showMin3G
@@ -76,6 +78,7 @@ integer:config_keyChordPowerVolumeUp
 integer:config_keyChordPowerVolumeUp
 integer:config_longPressOnPowerBehavior
 integer:config_longPressOnPowerBehavior
+integer:config_maxDesktopWindowingActiveTasks
 integer:config_maximumCallLogEntriesPerSim
 integer:config_metrics_pull_cooldown_millis
 integer:config_mobile_mtu
@@ -110,6 +113,8 @@ string-array:face_error_vendor
 string-array:fingerprint_acquired_vendor
 string-array:fingerprint_error_vendor
 string-array:pause_wallpaper_render_when_state_change
+string-array:sp_config_001_first_party_hals
+string-array:sp_config_001_ui_model_names
 string-array:thermal_mitigation_allowlisted_packages
 string-array:wfcSpnFormats
 string:ambientcue_first_time_edu_text
@@ -156,6 +161,7 @@ string:config_retailDemoPackageSignature
 string:config_secondaryHomePackage
 string:config_systemAppProtectionService
 string:config_systemBluetoothStack
+string:config_wallpaperCropperPackage
 string:data_connection_5g_plus
 string:def_wireless_charging_started_sound
 string:default_wallpaper_component
@@ -197,8 +203,6 @@ string:wifi_calling_settings_activation_instructions
 string:wifi_calling_settings_title
 string:wifi_calling_suggestion_summary
 string:wifi_calling_turn_on
-integer:config_maxDesktopWindowingActiveTasks
-string:config_wallpaperCropperPackage
 
 # NON AOSP
 color:system_error

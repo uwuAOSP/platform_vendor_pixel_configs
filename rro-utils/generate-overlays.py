@@ -31,6 +31,9 @@ _EXCLUDED_FILENAMES = {
     'stat_sys_branded_vpn.xml',
     'shortcut_base.png',
     'fingerprint_location_animation.mp4',
+    'fingerprint_sp_apply_2024.json',
+    'fingerprint_sp_expressive.json',
+    'udfps_edu_lottie.xml',
     'ic_5g_plus_mobiledata.xml',
     'ic_5g_plus_mobiledata_updated.xml',
 }
