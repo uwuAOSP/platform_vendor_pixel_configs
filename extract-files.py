@@ -4,6 +4,7 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+import fnmatch
 import os
 import re
 import subprocess
@@ -47,19 +48,26 @@ def inject_optional_uses_libs():
     if not OPTIONAL_LIBS_FILE.is_file() or not ANDROID_BP.is_file():
         return
 
-    bp = ANDROID_BP.read_text()
+    patterns = []
     for line in OPTIONAL_LIBS_FILE.read_text().splitlines():
         line = line.strip()
         if not line or line.startswith('#'):
             continue
-        apk_path, _, rest = line.partition(';')
+        apk_glob, _, rest = line.partition(';')
         m = re.search(r'LIBS=(.+)', rest)
         if not m:
             continue
         libs = ', '.join(f'"{lib.strip()}"' for lib in m.group(1).split(','))
-        needle = f'apk: "proprietary/{apk_path}",'
-        replacement = f'{needle}\n    optional_uses_libs: [{libs}],'
-        bp = bp.replace(needle, replacement, 1)
+        patterns.append((apk_glob.strip(), libs))
+
+    def add_libs(match):
+        apk_path = match.group(1)
+        for apk_glob, libs in patterns:
+            if fnmatch.fnmatchcase(apk_path, apk_glob):
+                return f'{match.group(0)}\n    optional_uses_libs: [{libs}],'
+        return match.group(0)
+
+    bp = re.sub(r'apk: "proprietary/([^"]+)",', add_libs, ANDROID_BP.read_text())
     ANDROID_BP.write_text(bp)
 
 
