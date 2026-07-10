@@ -213,7 +213,7 @@
     </string-array>
 
     <!-- Colon separated list of package names that should be granted Notification Listener access -->
-    <string name="config_defaultListenerAccessPackages" translatable="false">com.android.launcher3:com.google.android.setupwizard:com.google.android.apps.pixelmigrate</string>
+    <string name="config_defaultListenerAccessPackages" translatable="false">com.android.launcher3:com.google.android.setupwizard:com.google.android.apps.pixelmigrate:com.google.ambient.streaming</string>
 
     <!-- The component name, flattened to a string, for the default autofill service
          to  enabled for a user. This service must be trusted, as it can be activated
@@ -230,6 +230,7 @@
      -->
     <string-array name="config_companionDevicePackages" translatable="false">
         <item>com.google.android.apps.wear.companion</item>
+        <item>com.google.android.glasses.companion</item>
     </string-array>
 
     <!-- A list of SHA256 Certificates managing companion device(s) by the same manufacturers as
@@ -241,6 +242,7 @@
      -->
     <string-array name="config_companionDeviceCerts" translatable="false">
         <item>48:ED:00:58:D1:B6:63:8E:39:A6:E4:C2:DF:1C:4D:5F:DF:59:3F:69:6B:F3:1B:09:A8:8F:93:14:1E:AF:60:0F</item>
+        <item>B0:CC:8F:45:4E:F3:42:C5:81:A2:EC:ED:1C:AD:BD:D4:ED:32:03:F4:E0:21:15:0C:97:53:6D:B9:6E:F8:60:FE</item>
     </string-array>
 
     <!-- The component name, flattened to a string, for the system's credential manager
@@ -320,19 +322,12 @@
     <!-- Default component for QR code scanner -->
     <string name="config_defaultQrCodeComponent">com.google.android.gms/.mlkit.barcode.ui.PlatformBarcodeScanningActivityProxy</string>
 
+    <!-- Intent action of the default QR code scanner component  -->
+    <string name="config_defaultQrCodeComponentIntentAction">com.google.android.gms.mlkit_barcode_ui.SCAN_QR_CODE</string>
+
     <!-- List of certificate to be used for font fs-verity integrity verification -->
     <string-array name="config_fontManagerServiceCerts" translatable="false">
         <item>/product/etc/security/fsverity/gms_fsverity_cert.der</item>
-    </string-array>
-
-    <!-- Certificate digests for trusted apps that will be allowed to obtain the knownSigner
-         permission for computer control access. The digest should be computed over the
-         DER encoding of the trusted certificate using the SHA-256 digest algorithm. -->
-    <string-array name="config_accessComputerControlKnownSigners">
-        <item>1975B2F17177BC89A5DFF31F9E64A6CAE281A53DC1D1D59B1D147FE1C82AFA00</item>
-        <item>7075F275C3B82619A37B1FA393B8F9D793F0B3F55148C6251AA959C340BB74B4</item>
-        <item>B8EAA018CA7394FD47A3FA7F1FEB7A6C570CD55D9FE968BC3829062B6656AE32</item>
-        <item>103938EE4537E59E8EE792F654504FB8346FC6B346D0BBC4415FC339FCFC8EC1</item>
     </string-array>
 
     <!-- Certificate digests for trusted apps that will be allowed to obtain the knownSigner
@@ -389,10 +384,10 @@
         <item>key_summarization</item>
     </string-array>
 
-    <!--For App Function, this configuration lists package names grouped as "Device Settings".
-        Packages in this list share the same App Function access settings. In the UI, they are
-        presented as a single "Device Settings" item rather than individually. -->
-    <string-array name="config_appFunctionDeviceSettingsPackages" translatable="false">
+    <!--For App Interaction, this configuration lists package names grouped as "Device assistance".
+        Packages in this list share the same App Interaction history settings. In the UI, they are
+        presented as a single "Device assistance" item rather than individually. -->
+    <string-array name="config_appInteractionDeviceAssistancePackages" translatable="false">
         <item>com.android.settings</item>
         <item>com.google.android.permissioncontroller</item>
         <item>com.google.android.apps.wellbeing</item>
@@ -411,4 +406,7 @@
 
     <!-- Action for opening trusted location settings page [CHAR LIMIT=NONE] [DO NOT TRANSLATE] -->
     <string name="trusted_location_settings_action" translatable="false">com.google.android.gms.significantplaces.settings.TRUSTED_PLACES_SETTINGS</string>
+
+    <!-- The package name of the allowlist provider service -->
+    <string name="config_allowlistProviderServicePackage">com.google.android.gms</string>
 </resources>

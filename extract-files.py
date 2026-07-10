@@ -47,6 +47,10 @@ APEX_BP_PROPERTIES = {
         'overrides': ['com.android.extservices'],
         'apps': ['GoogleExtServices'],
     },
+    'com.google.android.gmssystem.prodvic': {
+        'apps': ['PrebuiltGmsCoreVic'],
+        'product_specific': True,
+    },
 }
 
 

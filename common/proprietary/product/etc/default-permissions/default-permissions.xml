@@ -78,6 +78,10 @@
         <permission name="android.permission.ACTIVITY_RECOGNITION" fixed="false"/>
         <!-- Used to display notifications for Spectrum Speedboost and Satellite eSOS -->
         <permission name="android.permission.POST_NOTIFICATIONS" fixed="false"/>
+        <!-- Place the diagnostic call to Google phone number -->
+        <permission name="android.permission.CALL_PHONE" fixed="false"/>
+        <!-- Write the Google phone number into the contact list -->
+        <permission name="android.permission.WRITE_CONTACT" fixed="false"/>
     </exception>
 
     <exception package="com.google.android.apps.pixel.relationships">

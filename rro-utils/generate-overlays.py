@@ -22,6 +22,11 @@ EXCLUDE_TAGS_FILE = _SCRIPT_DIR / 'exclude-tag.txt'
 _BEAUTIFY_SKIP_OVERLAYS = {
     'PixelSetupWizardOverlay2024_GMS',
     'PixelSetupWizardOverlayExpressive_GMS',
+    'PixelDocumentsUIGoogleOverlay_GMS',
+}
+
+_TARGET_PACKAGE_SUBSTITUTIONS = {
+    'com.google.android.telecomresources': 'com.android.server.telecom',
 }
 
 _EXCLUDED_FILENAMES = {
@@ -36,6 +41,10 @@ _EXCLUDED_FILENAMES = {
     'udfps_edu_lottie.xml',
     'ic_5g_plus_mobiledata.xml',
     'ic_5g_plus_mobiledata_updated.xml',
+    'a11ymenu_intro.xml',
+    '$a11ymenu_intro__0.xml',
+    'ic_logo_a11y_assistant.xml',
+    '$ic_logo_a11y_assistant__0.xml',
 }
 
 
@@ -96,6 +105,18 @@ def apply_text_substitutions(overlay_dir: Path):
             new_text = new_text.replace(old, new)
         if new_text != text:
             xml_file.write_text(new_text, encoding='utf-8')
+
+
+def retarget_overlay_packages(overlay_dir: Path):
+    for path in overlay_dir.rglob('*'):
+        if path.name not in ('.overlay-meta.json', 'AndroidManifest.xml'):
+            continue
+        text = path.read_text(encoding='utf-8')
+        new_text = text
+        for old, new in _TARGET_PACKAGE_SUBSTITUTIONS.items():
+            new_text = new_text.replace(old, new)
+        if new_text != text:
+            path.write_text(new_text, encoding='utf-8')
 
 
 def apply_exclude_tags(overlay_dir: Path):
@@ -209,6 +230,7 @@ def main():
     delete_excluded_files(overlay_dir)
     rename_dollar_files(overlay_dir)
     apply_exclude_tags(overlay_dir)
+    retarget_overlay_packages(overlay_dir)
     for overlay_subdir in sorted(overlay_dir.iterdir()):
         if not overlay_subdir.is_dir():
             continue
