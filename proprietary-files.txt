@@ -249,7 +249,6 @@ system/priv-app/TagGoogle/TagGoogle.apk;OVERRIDES=Tag;PRESIGNED
 # Turbo
 product/priv-app/TurboPrebuilt/TurboPrebuilt.apk;PRESIGNED
 system_ext/lib64/libpowerstatshaldataprovider.so
-system/lib64/libprotobuf-cpp-lite-6.33.5.so
 system_ext/priv-app/TurboAdapter/TurboAdapter.apk
 
 # Voice
