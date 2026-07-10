@@ -39,9 +39,23 @@ COMMON_DIR = REPO_ROOT / 'common'
 ANDROID_BP = COMMON_DIR / 'Android.bp'
 PRODUCT_MK = COMMON_DIR / 'common-vendor.mk'
 OPTIONAL_LIBS_FILE = REPO_ROOT / 'optional-libs.txt'
-EXT_SERVICES_PY = REPO_ROOT / 'extract-GoogleExtServices.py'
 GENERATE_OVERLAYS_PY = REPO_ROOT / 'rro-utils' / 'generate-overlays.py'
 OVERLAY_DIR = COMMON_DIR / 'proprietary' / 'product' / 'overlay'
+
+APEX_BP_PROPERTIES = {
+    'com.google.android.extservices': {
+        'overrides': ['com.android.extservices'],
+        'apps': ['GoogleExtServices'],
+    },
+}
+
+
+def _bp_value(value):
+    if isinstance(value, bool):
+        return 'true' if value else 'false'
+    if isinstance(value, list):
+        return '[' + ', '.join(f'"{v}"' for v in value) + ']'
+    return f'"{value}"'
 
 
 def inject_optional_uses_libs():
@@ -68,6 +82,17 @@ def inject_optional_uses_libs():
         return match.group(0)
 
     bp = re.sub(r'apk: "proprietary/([^"]+)",', add_libs, ANDROID_BP.read_text())
+    ANDROID_BP.write_text(bp)
+
+
+def inject_apex_bp_properties():
+    if not ANDROID_BP.is_file():
+        return
+    bp = ANDROID_BP.read_text()
+    for module, props in APEX_BP_PROPERTIES.items():
+        needle = f'name: "{module}",'
+        extra = ''.join(f'\n    {k}: {_bp_value(v)},' for k, v in props.items())
+        bp = bp.replace(needle, needle + extra, 1)
     ANDROID_BP.write_text(bp)
 
 
@@ -105,21 +130,6 @@ def append_overlays_include():
     body = PRODUCT_MK.read_text()
     if 'overlays.mk' not in body:
         PRODUCT_MK.write_text(body.rstrip() + line)
-
-
-def run_extract_googleextservices(src: str):
-    if not EXT_SERVICES_PY.is_file():
-        return
-    src_path = Path(src)
-    dump_path = src_path if src_path.is_dir() else src_path.with_suffix('')
-    if not dump_path.is_dir():
-        return
-    subprocess.run(
-        [sys.executable, str(EXT_SERVICES_PY), str(dump_path), str(COMMON_DIR)],
-        cwd=REPO_ROOT,
-        check=False,
-    )
-
 
 def run_generate_overlays(src: str):
     if not GENERATE_OVERLAYS_PY.is_file() or not OVERLAY_DIR.is_dir():
@@ -187,11 +197,11 @@ if __name__ == '__main__':
     utils.run()
 
     inject_optional_uses_libs()
+    inject_apex_bp_properties()
     inject_turbo_adapter_required()
     append_overlays_include()
 
     if not any(a in ('--regenerate_makefiles', '-m') for a in sys.argv):
         src = detect_source()
         if src and src not in ('adb', ''):
-            run_extract_googleextservices(src)
             run_generate_overlays(src)

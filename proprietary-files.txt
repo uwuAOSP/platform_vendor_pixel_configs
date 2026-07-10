@@ -25,8 +25,7 @@ product/priv-app/PrebuiltDeskClockGoogle_76007351/PrebuiltDeskClockGoogle_760073
 product/priv-app/DevicePersonalizationPrebuiltPixel2024-playstore_aiai_20250306.00_RC10/DevicePersonalizationPrebuiltPixel2024-playstore_aiai_20250306.00_RC10.apk;PRESIGNED
 
 # ExtServices
-system/etc/permissions/privapp_allowlist_com.google.android.ext.services.xml|cff72cd3f779c862506e48150c3f51f63aed98e3
-system/priv-app/GoogleExtServices/GoogleExtServices.apk;OVERRIDES=ExtServices;PRESIGNED|205976a840332d76ed8d2a23cc44429257c93c02
+system/apex/com.google.android.extservices.apex
 
 # Files
 product/priv-app/FilesPrebuilt/FilesPrebuilt.apk;PRESIGNED
