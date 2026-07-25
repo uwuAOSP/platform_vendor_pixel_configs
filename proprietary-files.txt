@@ -77,7 +77,7 @@ product/app/LocationHistoryPrebuilt/LocationHistoryPrebuilt.apk;PRESIGNED
 product/app/Maps/Maps.apk;PRESIGNED
 
 # ModuleMetadata
-product/app/ModuleMetadataGoogle/ModuleMetadataGoogle.apk;PRESIGNED
+product/app/ModuleMetadataGoogle/ModuleMetadataGoogle.apk;OVERRIDES=ModuleMetadata;PRESIGNED
 
 # Offline VoiceRecognition Models
 product/usr/srec/en-US/SODA_punctuation_config.pb

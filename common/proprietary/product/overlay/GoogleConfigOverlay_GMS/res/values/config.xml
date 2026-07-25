@@ -35,6 +35,9 @@
         <item>com.android.vending</item>
     </string-array>
 
+    <!-- Package providing metadata for Google Play system updates. -->
+    <string name="config_defaultModuleMetadataProvider" translatable="false">com.google.android.modulemetadata</string>
+
     <!-- Whether the primary location time zone provider is enabled.
          This setting is ignored if config_enableGeolocationTimeZoneDetection is false.
 
