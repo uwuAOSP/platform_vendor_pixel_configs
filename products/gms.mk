@@ -33,6 +33,11 @@ PRODUCT_PACKAGES += \
 	GoogleSettingsOverlay
 
 # SetupWizard Props
+ifeq ($(TARGET_IS_TABLET),true)
+PRODUCT_PRODUCT_PROPERTIES += \
+    enable_one_pane_in_embedded_activity=true
+endif
+
 PRODUCT_PRODUCT_PROPERTIES += \
     ro.setupwizard.enterprise_mode=1 \
     ro.setupwizard.esim_cid_ignore=00000001 \
