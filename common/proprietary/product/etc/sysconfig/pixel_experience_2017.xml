@@ -55,19 +55,9 @@
         <component class="com.android.storagemanager.deletionhelper.DeletionHelperActivity" enabled="false" />
     </component-override>
 
-    <!-- Make sure photos/video previews are handled by Photos. -->
-    <component-override package="com.google.android.apps.nbu.files" >
-        <component class="com.google.android.apps.nbu.files.gateway.preview.PreviewActivity" enabled="false" />
-    </component-override>
-
     <component-override package="com.android.settings" >
         <!-- Display regulatory info in settings. -->
         <component class=".RegulatoryInfoDisplayActivity" enabled="true" />
-    </component-override>
-
-    <!-- Disable legacy Switch Access. -->
-    <component-override package="com.google.android.marvin.talkback" >
-        <component class="com.android.switchaccess.SwitchAccessService" enabled="false" />
     </component-override>
 
     <!-- Feature flag on RVC builds for AER requirements, b/159247801 -->

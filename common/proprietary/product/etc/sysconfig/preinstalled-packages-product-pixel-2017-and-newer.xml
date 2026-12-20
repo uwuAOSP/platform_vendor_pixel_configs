@@ -99,13 +99,6 @@
         <do-not-install-in user-type="android.os.usertype.profile.PRIVATE" />
     </install-in-user-type>
 
-    <!--  Files (FilesPrebuilt) -->
-    <install-in-user-type package="com.google.android.apps.nbu.files">
-        <install-in user-type="FULL" />
-        <install-in user-type="PROFILE" />
-        <do-not-install-in user-type="android.os.usertype.profile.CLONE" />
-    </install-in-user-type>
-
     <!-- SettingsIntelligence (SettingsIntelligenceGooglePrebuilt) -->
     <install-in-user-type package="com.google.android.settings.intelligence">
         <install-in user-type="FULL" />
@@ -118,14 +111,6 @@
         <install-in user-type="FULL" />
         <install-in user-type="android.os.usertype.profile.MANAGED" />
         <install-in user-type="android.os.usertype.profile.PRIVATE" />
-    </install-in-user-type>
-
-    <!--  Gmail (PrebuiltGmail) -->
-    <install-in-user-type package="com.google.android.gm">
-        <install-in user-type="FULL" />
-        <install-in user-type="PROFILE" />
-        <do-not-install-in user-type="android.os.usertype.profile.CLONE" />
-        <do-not-install-in user-type="android.os.usertype.profile.PRIVATE" />
     </install-in-user-type>
 
     <!--  Google Play Movies & TV (PlayVideos) -->
@@ -144,28 +129,10 @@
         <do-not-install-in user-type="android.os.usertype.profile.PRIVATE" />
     </install-in-user-type>
 
-    <!-- Maps (Maps) -->
-    <install-in-user-type package="com.google.android.apps.maps">
-        <install-in user-type="FULL" />
-        <install-in user-type="PROFILE" />
-        <do-not-install-in user-type="android.os.usertype.profile.CLONE" />
-        <do-not-install-in user-type="android.os.usertype.profile.PRIVATE" />
-    </install-in-user-type>
-
     <!--  Messages (PrebuiltBugle) -->
     <install-in-user-type package="com.google.android.apps.messaging">
         <install-in user-type="FULL" />
         <install-in user-type="android.os.usertype.profile.MANAGED" />
-    </install-in-user-type>
-
-    <!--  Personal Safety (SafetyHubLprPrebuilt)
-    TODO(b/259301078): Check if this should be preinstalled on SYSTEM user -->
-    <install-in-user-type package="com.google.android.apps.safetyhub">
-        <install-in user-type="SYSTEM" />
-        <install-in user-type="FULL" />
-        <install-in user-type="PROFILE" />
-        <do-not-install-in user-type="android.os.usertype.profile.CLONE" />
-        <do-not-install-in user-type="android.os.usertype.profile.PRIVATE" />
     </install-in-user-type>
 
     <!--  Phone (GoogleDialer) -->
@@ -310,11 +277,6 @@
         <install-in user-type="FULL" />
     </install-in-user-type>
 
-    <!--  TalkBack Accessibility Service (TalkBack) -->
-    <install-in-user-type package="com.google.android.marvin.talkback">
-        <install-in user-type="FULL" />
-    </install-in-user-type>
-
     <!--  GMS Core Kids Prebuilt (KidsSupervisionStub) -->
     <install-in-user-type package="com.google.android.gms.supervision">
         <install-in user-type="FULL" />
@@ -360,12 +322,6 @@
     <!-- AdServices TVP (PrebuiltGoogleAdservicesTvp) -->
     <install-in-user-type package="com.google.mainline.adservices">
         <install-in user-type="SYSTEM" />
-        <install-in user-type="FULL" />
-        <install-in user-type="android.os.usertype.profile.MANAGED" />
-    </install-in-user-type>
-
-    <!-- Screenshot Editor (RELEASE_PACKAGE_MARKUP) -->
-    <install-in-user-type package="com.google.android.markup">
         <install-in user-type="FULL" />
         <install-in user-type="android.os.usertype.profile.MANAGED" />
     </install-in-user-type>

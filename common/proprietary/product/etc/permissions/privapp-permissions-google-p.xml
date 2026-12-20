@@ -49,10 +49,6 @@ It allows additional grants on top of privapp-permissions-platform.xml
         <permission name="android.permission.ATTRIBUTE_WORK_TO_OTHER_APPS"/>
     </privapp-permissions>
 
-    <privapp-permissions package="com.google.android.apps.nbu.files">
-        <permission name="android.permission.PACKAGE_USAGE_STATS"/>
-    </privapp-permissions>
-
     <privapp-permissions package="com.google.android.apps.camera.services">
         <permission name="android.permission.INTERACT_ACROSS_USERS"/>
         <permission name="android.permission.MODIFY_AUDIO_ROUTING"/>
@@ -130,10 +126,6 @@ It allows additional grants on top of privapp-permissions-platform.xml
         <permission name="android.permission.SATELLITE_COMMUNICATION"/>
     </privapp-permissions>
 
-    <privapp-permissions package="com.google.android.apps.maps">
-        <permission name="android.permission.SATELLITE_COMMUNICATION"/>
-    </privapp-permissions>
-
     <privapp-permissions package="com.google.android.apps.pixel.creativeassistant">
         <permission name="android.permission.INTERACT_ACROSS_USERS"/>
     </privapp-permissions>
@@ -172,26 +164,6 @@ It allows additional grants on top of privapp-permissions-platform.xml
         <permission name="android.permission.START_ACTIVITIES_FROM_BACKGROUND"/>
         <permission name="android.permission.SUBSTITUTE_NOTIFICATION_APP_NAME"/>
         <permission name="android.permission.WRITE_EMBEDDED_SUBSCRIPTIONS"/>
-        <permission name="android.permission.WRITE_SECURE_SETTINGS"/>
-    </privapp-permissions>
-
-    <privapp-permissions package="com.google.android.apps.safetyhub">
-        <permission name="android.permission.ACCESS_BACKGROUND_LOCATION"/>
-        <permission name="android.permission.ACCESS_CONTEXT_HUB"/>
-        <permission name="android.permission.ACCESS_FINE_LOCATION"/>
-        <permission name="android.permission.ACTIVITY_RECOGNITION"/>
-        <permission name="android.permission.CALL_PRIVILEGED"/>
-        <permission name="android.permission.CAPTURE_AUDIO_OUTPUT"/>
-        <permission name="android.permission.BYPASS_CONCURRENT_RECORD_AUDIO_RESTRICTION"/>
-        <permission name="android.permission.CONTROL_INCALL_EXPERIENCE"/>
-        <permission name="android.permission.MANAGE_USERS"/>
-        <permission name="android.permission.MODIFY_PHONE_STATE"/>
-        <permission name="android.permission.READ_PRIVILEGED_PHONE_STATE"/>
-        <permission name="android.permission.READ_SYSTEM_GRAMMATICAL_GENDER"/>
-        <permission name="android.permission.RECEIVE_EMERGENCY_BROADCAST"/>
-        <permission name="android.permission.RECORD_AUDIO"/>
-        <permission name="android.permission.SCHEDULE_EXACT_ALARM"/>
-        <permission name="android.permission.START_ACTIVITIES_FROM_BACKGROUND"/>
         <permission name="android.permission.WRITE_SECURE_SETTINGS"/>
     </privapp-permissions>
 
@@ -893,10 +865,6 @@ It allows additional grants on top of privapp-permissions-platform.xml
 
     <privapp-permissions package="com.google.android.onetimeinitializer">
         <permission name="android.permission.CHANGE_COMPONENT_ENABLED_STATE"/>
-    </privapp-permissions>
-
-    <privapp-permissions package="com.google.audio.hearing.visualization.accessibility.scribe">
-        <permission name="android.permission.SCHEDULE_EXACT_ALARM"/>
     </privapp-permissions>
 
     <privapp-permissions package="com.google.android.apps.cbrsnetworkmonitor">

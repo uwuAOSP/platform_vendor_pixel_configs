@@ -10,7 +10,6 @@
         <item>com.android.vending</item>
         <item>com.google.android.gms</item>
         <item>com.google.android.contacts</item>
-        <item>com.google.android.apps.safetyhub</item>
         <item>com.google.android.apps.wellbeing</item>
         <item>com.google.android.GoogleCamera</item>
         <item>com.google.android.googlequicksearchbox</item>
@@ -23,7 +22,6 @@
         <item>com.google.android.settings.intelligence</item>
         <item>com.android.settings.intelligence</item>
         <item>com.google.android.documentsui</item>
-        <item>com.google.android.apps.nbu.files</item>
         <item>com.google.android.apps.tips</item>
         <item>com.google.android.apps.assistant</item>
         <item>com.google.android.apps.searchlite</item>
@@ -33,7 +31,7 @@
         <item>com.google.android.apps.tycho</item>
         <item>com.google.android.apps.internal.betterbug</item>
         <item>com.google.android.apps.internal.gyotaku</item>
-        <item>com.google.android.webview</item>
+        <item>com.android.webview</item>
         <item>com.google.android.trichromelibrary</item>
     </string-array>
 </resources>

@@ -23,18 +23,8 @@
         <install-in user-type="SYSTEM" />
     </install-in-user-type>
 
-    <!-- Live Transcribe & Sound Notifications (RELEASE_PACKAGE_LIVE_TRANSCRIBE) -->
-    <install-in-user-type package="com.google.audio.hearing.visualization.accessibility.scribe">
-        <install-in user-type="FULL" />
-    </install-in-user-type>
-
     <!-- Pixel diagnosticstool app (DiagnosticsToolPrebuilt) -->
     <install-in-user-type package="com.google.android.apps.diagnosticstool">
-        <install-in user-type="FULL" />
-    </install-in-user-type>
-
-    <!-- Sound Amplifier (SoundAmplifierPrebuilt) -->
-    <install-in-user-type package="com.google.android.accessibility.soundamplifier">
         <install-in user-type="FULL" />
     </install-in-user-type>
 

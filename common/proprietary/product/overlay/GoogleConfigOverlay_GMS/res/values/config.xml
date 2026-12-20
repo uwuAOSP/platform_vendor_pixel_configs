@@ -106,9 +106,6 @@
     <!-- The name of the package that will hold the system contacts role. -->
     <string name="config_systemContacts" translatable="false">com.google.android.contacts</string>
 
-    <!-- The name of the package that will hold the speech recognizer role by default. -->
-    <string name="config_systemSpeechRecognizer" translatable="false">com.google.android.tts</string>
-
     <!-- The name of the package that will hold the wellbeing role. -->
     <string name="config_systemWellbeing" translatable="false">com.google.android.apps.wellbeing</string>
 
@@ -182,17 +179,6 @@
     <!-- Flag indicating which package name can access DeviceConfig table -->
     <string name="config_deviceConfiguratorPackageName" translatable="false">com.google.android.gms</string>
 
-    <!-- The component name, flattened to a string, for the default accessibility service to be
-         enabled by the accessibility shortcut. This service must be trusted, as it can be activated
-         without explicit consent of the user. If no accessibility service with the specified name
-         exists on the device, the accessibility shortcut will be disabled by default. -->
-    <string name="config_defaultAccessibilityService" translatable="false">com.google.android.marvin.talkback/.TalkBackService</string>
-
-    <!-- The component name, flattened to a string, for the default select to speak service to be
-         enabled by the accessibility keyboard shortcut. If the service with the specified component
-         name is not preinstalled then this shortcut will do nothing. -->
-    <string name="config_defaultSelectToSpeakService" translatable="false">com.google.android.marvin.talkback/com.google.android.accessibility.selecttospeak.SelectToSpeakService</string>
-
     <!-- The component name, flattened to a string, for the default voice access service to be
      enabled by the accessibility keyboard shortcut. If the service with the specified component
      name is not preinstalled then this shortcut will do nothing. -->
@@ -203,9 +189,7 @@
          preinstalled. -->
     <string-array name="config_trustedAccessibilityServices" translatable="false">
         <item>com.google.android.apps.accessibility.voiceaccess/com.google.android.apps.accessibility.voiceaccess.JustSpeakService</item>
-        <item>com.google.android.accessibility.switchaccess/com.android.switchaccess.SwitchAccessService</item>
         <item>com.android.systemui.accessibility.accessibilitymenu/com.android.systemui.accessibility.accessibilitymenu.AccessibilityMenuService</item>
-        <item>com.google.android.marvin.talkback/com.google.android.accessibility.selecttospeak.SelectToSpeakService</item>
     </string-array>
 
     <string-array name="config_forceInvertPackageBlocklist" translatable="false">

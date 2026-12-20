@@ -56,9 +56,6 @@
     <!-- If GoogleCellBroadcastServiceModule is installed, let it run in the background -->
     <allow-in-power-save package="com.google.android.cellbroadcastreceiver" />
 
-    <!-- If "Personal Safety" app is installed, let it run in the background -->
-    <allow-in-power-save package="com.google.android.apps.safetyhub" />
-
     <!-- If CarrierServices is installed, it must always have network access to
          reliably receive IMS messages. -->
     <allow-in-power-save package="com.google.android.ims" />
@@ -74,7 +71,6 @@
     <!-- Apps below are required on all GMS devices -->
     <app-link package="com.android.vending" />
     <app-link package="com.google.android.gms" />
-    <app-link package="com.google.android.apps.maps" />
     <app-link package="com.google.android.youtube" />
     <app-link package="com.google.android.apps.docs" />
     <app-link package="com.google.android.talk" />
