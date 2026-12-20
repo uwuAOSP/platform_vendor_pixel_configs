@@ -65,4 +65,5 @@ PRODUCT_PRODUCT_PROPERTIES += \
 PRODUCT_PRODUCT_PROPERTIES += \
     setupwizard.theme=glif_expressive
 
-$(call inherit-product, vendor/pixel/gms/common/common-vendor.mk)
+include vendor/pixel/configs/common/configs.mk
+$(call inherit-product, vendor/pixel/prebuilts/common/common-vendor.mk)

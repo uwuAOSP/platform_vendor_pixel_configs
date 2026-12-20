@@ -14,4 +14,4 @@
 # limitations under the License.
 #
 
-include vendor/pixel/gms/common/BoardConfigVendor.mk
+include vendor/pixel/prebuilts/common/BoardConfigVendor.mk

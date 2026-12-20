@@ -3,7 +3,7 @@
 ## Basic usage
 
 - If you just wanna use this repository, then you just need to include `products/gms.mk`
-- This is as simple as: `$(call inherit-product-if-exists, vendor/pixel/gms/products/gms.mk)`
+- This is as simple as: `$(call inherit-product-if-exists, vendor/pixel/configs/products/gms.mk)`
 
 ## Advanced usage
 
