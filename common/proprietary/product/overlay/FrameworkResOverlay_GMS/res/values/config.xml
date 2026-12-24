@@ -4,16 +4,6 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <!-- Package name(s) containing location provider support. These packages will be auto-granted
-         several permissions by the system, and should be system packages. -->
-    <string-array name="config_locationProviderPackageNames" translatable="false">
-        <item>com.google.android.gms</item>
-        <item>com.android.location.fused</item>
-    </string-array>
-
-    <!-- Package name for the device provisioning package. -->
-    <string name="config_deviceProvisioningPackage">com.google.android.apps.work.oobconfig</string>
-
     <!-- The list of packages that will use ANGLE as the GLES driver -->
     <string-array name="config_angleAllowList">
         <item>com.dreamgames.royalmatch</item>

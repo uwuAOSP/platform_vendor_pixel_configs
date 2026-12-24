@@ -18,7 +18,7 @@
     <string name="config_systemWellbeing" translatable="false">com.google.android.apps.wellbeing</string>
 
     <!-- Colon separated list of package names that should be granted DND access -->
-    <string name="config_defaultDndAccessPackages" translatable="false">com.google.android.GoogleCamera:com.google.android.gms:com.google.intelligence.sense:com.google.android.settings.intelligence:com.google.android.apps.wellbeing:com.google.android.dialer:com.google.android.apps.diagnosticstool</string>
+    <string name="config_defaultDndAccessPackages" translatable="false">com.google.android.gms:com.google.android.settings.intelligence:com.google.android.apps.wellbeing:com.google.android.dialer</string>
 
     <!-- An array of packages that can make sound on the ringer stream in priority-only DND
      mode -->
@@ -37,7 +37,7 @@
     </string-array>
 
     <!-- Colon separated list of package names that should be granted Notification Listener access -->
-    <string name="config_defaultListenerAccessPackages" translatable="false">com.android.launcher3:com.google.android.setupwizard:com.google.android.apps.pixelmigrate:com.google.android.as:com.google.android.projection.gearhead:com.google.pixel.exo:com.google.android.odad</string>
+    <string name="config_defaultListenerAccessPackages" translatable="false">com.android.launcher3:com.google.android.setupwizard:com.google.android.as:com.google.android.projection.gearhead</string>
 
     <!-- The component name, flattened to a string, for the default field classification service
          to  enabled for a user. This service must be trusted, as it can be activated
@@ -89,13 +89,6 @@
     -->
     <string name="config_defaultSystemCaptionsManagerService" translatable="false">com.google.android.as/com.google.android.apps.miphone.aiai.captions.SystemCaptionsManagerService</string>
 
-    <!-- The package name for the incident report approver app.
-        This app is usually PermissionController or an app that replaces it.  When
-        a bugreport or incident report with EXPLICT-level sharing flags is going to be
-        shared, this app will be sent the PENDING_INCIDENT_REPORTS_CHANGED broadcast.
-    -->
-    <string name="config_incidentReportApproverPackage" translatable="false">com.google.android.permissioncontroller</string>
-
     <!-- The package name for the system's content capture service.
          This service must be trusted, as it can be activated without explicit consent of the user.
          If no service with the specified name exists on the device, content capture will be
@@ -103,13 +96,6 @@
          Example: "com.android.contentcapture/.ContentcaptureService"
     -->
     <string name="config_defaultContentCaptureService" translatable="false">com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiContentCaptureService</string>
-
-    <!-- The package name for the system's consumer of dynamic instrumentation events.
-         This service must be trusted, as it can be activated without explicit consent of the user.
-         If no service with the specified name exists on the device, the data will be discarded.
-         Example: "com.android.instrumentation/.DynamicInstrumentationEventConsumer"
-    -->
-    <string name="config_dynamicInstrumentationEventConsumer" translatable="false">com.google.android.odad/com.google.android.apps.miphone.odad.hb.HummingbirdEventService</string>
 
     <!-- The package name for the system's augmented autofill service.
          This service must be trusted, as it can be activated without explicit consent of the user.
@@ -247,7 +233,6 @@
         <item>com.google.android.gms</item>
         <item>com.android.systemui</item>
         <item>com.android.settings</item>
-        <item>com.google.android.apps.pixelmigrate</item>
         <item>com.google.android.apps.restore</item>
     </string-array>
 
@@ -262,10 +247,6 @@
     <!-- Package name that will receive an explicit manifest broadcast for
          android.os.action.POWER_SAVE_MODE_CHANGED. -->
     <string name="config_powerSaveModeChangedListenerPackage" translatable="false">com.google.android.flipendo</string>
-
-    <!-- Chooser image editing activity.  Must handle ACTION_EDIT image/png intents.
-         This name is in the ComponentName flattened format (package/class) [DO NOT TRANSLATE]  -->
-    <string name="config_preferredSystemImageEditor" translatable="false">com.google.android.apps.pixel.creativeassistant/com.google.android.apps.pixel.creativeassistant.ExternalEditActivity</string>
 
     <!-- Package name of the on-device intelligent processor for system UI
          features. Examples include the search functionality or the app

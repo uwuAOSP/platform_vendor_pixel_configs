@@ -4,9 +4,6 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <!-- Intentionally unset. Vendors should set this in an overlay. -->
-    <string name="trusted_quick_viewer_package" translatable="false">com.google.android.apps.docs</string>
-
     <!-- Indicates if DocumentsUI should handle VIEW_DOWNLOADS Intent.
     on ARC++ devices, there exists another handler which handles VIEW_DOWNLOADS Intent. -->
     <bool name="handle_view_downloads_intent">false</bool>

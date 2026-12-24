@@ -28,10 +28,6 @@ endif
 PRODUCT_PRODUCT_PROPERTIES += \
     ro.opa.eligible_device=true
 
-# GMS RRO overlay
-PRODUCT_PACKAGES += \
-	GoogleSettingsOverlay
-
 # SetupWizard Props
 ifeq ($(TARGET_IS_TABLET),true)
 PRODUCT_PRODUCT_PROPERTIES += \
