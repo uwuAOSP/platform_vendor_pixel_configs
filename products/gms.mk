@@ -28,6 +28,11 @@ endif
 PRODUCT_PRODUCT_PROPERTIES += \
     ro.opa.eligible_device=true
 
+# MagicPortrait Tensorflow dependency
+PRODUCT_PACKAGES += \
+    libtensorflowlite_jni \
+    MagicPortraitSymLink
+
 # SetupWizard Props
 ifeq ($(TARGET_IS_TABLET),true)
 PRODUCT_PRODUCT_PROPERTIES += \

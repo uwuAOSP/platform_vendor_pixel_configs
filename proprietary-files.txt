@@ -1,4 +1,4 @@
-# Extracted from blazer-ota-cp2a.260605.012
+# Extracted from cubs-ota-cd1a.261005.003.b1
 
 # AndroidAuto
 product/priv-app/AndroidAutoStubPrebuilt/AndroidAutoStubPrebuilt.apk;PRESIGNED
@@ -10,16 +10,16 @@ product/app/TrichromeLibrary-Stub/TrichromeLibrary-Stub.apk;PRESIGNED
 product/app/TrichromeLibrary/TrichromeLibrary.apk.gz
 
 # Calculator
-product/app/CalculatorGooglePrebuilt_85006267/CalculatorGooglePrebuilt_85006267.apk;OVERRIDES=ExactCalculator;PRESIGNED
+product/app/CalculatorGooglePrebuilt_85011599/CalculatorGooglePrebuilt_85011599.apk;OVERRIDES=ExactCalculator;PRESIGNED
 
 # Calendar
 product/app/CalendarGooglePrebuilt/CalendarGooglePrebuilt.apk;OVERRIDES=Calendar2,Calendar,Etar;PRESIGNED
 
 # Clock
-product/priv-app/PrebuiltDeskClockGoogle_76042511/PrebuiltDeskClockGoogle_76042511.apk;OVERRIDES=DeskClock;PRESIGNED
+product/priv-app/PrebuiltDeskClockGoogle_76060331/PrebuiltDeskClockGoogle_76060331.apk;OVERRIDES=DeskClock;PRESIGNED
 
 # Device Personalization Services
-product/priv-app/DevicePersonalizationAiAiPrebuiltPixel2025/DevicePersonalizationAiAiPrebuiltPixel2025.apk;PRESIGNED
+product/priv-app/DevicePersonalizationAiAiPrebuiltPixel2026/DevicePersonalizationAiAiPrebuiltPixel2026.apk;PRESIGNED
 
 # ExtServices
 system/apex/com.google.android.extservices.apex
@@ -73,21 +73,41 @@ product/app/NgaResources/NgaResources.apk;PRESIGNED
 # Contacts
 product/app/GoogleContacts/GoogleContacts.apk;OVERRIDES=Contacts,Contacts2;PRESIGNED
 
+# Now Playing
+product/app/NowPlayingPrebuilt/NowPlayingPrebuilt.apk;PRESIGNED
+
 # Photo
 product/app/Photos/Photos.apk;OVERRIDES=Gallery2,Glimpse;PRESIGNED
 
 # Print
 system/app/GooglePrintRecommendationService/GooglePrintRecommendationService.apk;OVERRIDES=PrintRecommendationService;PRESIGNED
 
+# Quick Share Extension
+system_ext/bin/mosey_server
+system_ext/lib64/libmosey_daemon_ffi.so
+system_ext/priv-app/MoseyApp/MoseyApp.apk;PRESIGNED
+
 # Security
 product/app/DevicePolicyPrebuilt-v10572820/DevicePolicyPrebuilt-v10572820.apk;PRESIGNED
 
 # Setup
-product/priv-app/GoogleRestorePrebuilt-v1007163/GoogleRestorePrebuilt-v1007163.apk;PRESIGNED
+product/priv-app/GoogleRestorePrebuilt-v1054408/GoogleRestorePrebuilt-v1054408.apk;PRESIGNED
 product/priv-app/PartnerSetupPrebuilt/PartnerSetupPrebuilt.apk;PRESIGNED
 product/priv-app/SearchSelectorPrebuilt/SearchSelectorPrebuilt.apk;PRESIGNED
-product/priv-app/SetupWizardPrebuilt_versioned/SetupWizardPrebuilt_versioned.apk;OVERRIDES=Provision;PRESIGNED
-system_ext/priv-app/SetupWizardPixelPrebuilt_versioned/SetupWizardPixelPrebuilt_versioned.apk;OVERRIDES=LineageSetupWizard;PRESIGNED
+product/priv-app/SetupWizardPrebuilt_cd1a/SetupWizardPrebuilt_cd1a.apk;OVERRIDES=Provision;PRESIGNED
+system_ext/priv-app/SetupWizardPixelPrebuilt_cd1a/SetupWizardPixelPrebuilt_cd1a.apk;OVERRIDES=LineageSetupWizard;PRESIGNED
+
+# Styles & Wallpapers
+product/app/AiIconsPrebuilt_20260121/AiIconsPrebuilt_20260121.apk;PRESIGNED
+product/app/PixelThemesStub2026/PixelThemesStub2026.apk
+product/app/PixelWallpapers2026/PixelWallpapers2026.apk;PRESIGNED
+product/app/WallpaperAIPrebuilt_10000372/WallpaperAIPrebuilt_10000372.apk;PRESIGNED
+product/app/WallpaperEmojiPrebuilt-p26-foldable-wallpaper/WallpaperEmojiPrebuilt-p26-foldable-wallpaper.apk;PRESIGNED
+product/priv-app/CustomizationBundlePrebuiltFullVersion/CustomizationBundlePrebuiltFullVersion.apk;PRESIGNED
+product/priv-app/PixelLiveWallpaperPrebuilt-27000055/PixelLiveWallpaperPrebuilt-27000055.apk;PRESIGNED
+product/priv-app/WallpaperEffect/WallpaperEffect.apk;PRESIGNED
+system_ext/priv-app/MagicPortraitWallpapers/MagicPortraitWallpapers.apk;PRESIGNED
+system_ext/priv-app/WallpaperPickerGoogleRelease/WallpaperPickerGoogleRelease.apk;OVERRIDES=ThemePicker,WallpaperPicker2;PRESIGNED
 
 # Tags
 system/priv-app/TagGoogle/TagGoogle.apk;OVERRIDES=Tag;PRESIGNED
