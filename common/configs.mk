@@ -53,8 +53,10 @@ PRODUCT_COPY_FILES += \
     vendor/pixel/configs/common/proprietary/system_ext/etc/default-permissions/default-permissions-com.google.android.mosey.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/default-permissions/default-permissions-com.google.android.mosey.xml \
     vendor/pixel/configs/common/proprietary/system_ext/etc/init/mosey.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/mosey.rc \
     vendor/pixel/configs/common/proprietary/system_ext/etc/permissions/privapp-permissions-com.google.android.mosey.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/privapp-permissions-com.google.android.mosey.xml \
-    vendor/pixel/configs/common/proprietary/system_ext/etc/permissions/privapp-permissions-google-se.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/privapp-permissions-google-se.xml \
-    vendor/pixel/configs/common/proprietary/system_ext/etc/vintf/manifest/manifest_mosey.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/vintf/manifest/manifest_mosey.xml
+    vendor/pixel/configs/common/proprietary/system_ext/etc/permissions/privapp-permissions-google-se.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/privapp-permissions-google-se.xml
+
+PRODUCT_PACKAGES += \
+    manifest_mosey.xml
 
 ifneq ($(WITH_GMS_COMMS_SUITE),false)
 PRODUCT_COPY_FILES += \

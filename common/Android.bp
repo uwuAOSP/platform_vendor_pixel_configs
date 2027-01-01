@@ -1,0 +1,10 @@
+/*
+ * SPDX-FileCopyrightText: The uwuAOSP Project
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+vintf_fragment {
+    name: "manifest_mosey.xml",
+    src: "proprietary/system_ext/etc/vintf/manifest/manifest_mosey.xml",
+    system_ext_specific: true,
+}
